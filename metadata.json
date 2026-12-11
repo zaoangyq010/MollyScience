@@ -1,0 +1,6 @@
+{
+  "name": "小小机械图鉴 — 小学五年级杠杆与滑轮原理图解",
+  "description": "面向小学五年级学生的杠杆原理与滑轮原理互动学习图鉴，涵盖24种常见生活用具的原理点标注、动态机理演示、互动实验室与分类测验。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
